@@ -1,7 +1,7 @@
 {
   "name": "@printee-network/ui",
-  "version": "0.1.0",
-  "description": "Le primitive grafiche comuni dei frontend Printee (shadcn/Radix + Tailwind 4) e i componenti che portano le regole d'interazione: campi numerici senza frecce, barra d'azione, paginazione.",
+  "version": "0.2.0",
+  "description": "Le primitive grafiche comuni dei frontend Printee (shadcn/Radix + Tailwind 4) e i componenti che portano le regole d'interazione: campi numerici senza frecce, barra d'azione, paginazione, anteprima di un logo su una foto.",
   "type": "module",
   "exports": {
     "./theme.css": "./theme.css",
